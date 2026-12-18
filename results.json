@@ -1,0 +1,12 @@
+{
+  "classes": 28,
+  "train_letters": 13440,
+  "test_letters": 3360,
+  "hog_knn_accuracy_pct": 90.0,
+  "cnn_accuracy_pct": 93.8,
+  "most_confused_pair": "ن read as ت (11 of 120)",
+  "word_lines": 400,
+  "segmentation_right_pct": 96.5,
+  "word_accuracy_pct": 79.2,
+  "word_accuracy_with_dictionary_pct": 96.5
+}
